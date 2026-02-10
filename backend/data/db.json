@@ -1,0 +1,60 @@
+{
+  "transactions": [
+    {
+      "id": 1,
+      "type": "deposit",
+      "price": 1000000,
+      "refId": 123270311,
+      "date": 1713977315961
+    },
+    {
+      "id": 2,
+      "type": "deposit",
+      "price": 500000,
+      "refId": 123270405,
+      "date": 1672532200000
+    },
+    {
+      "id": 3,
+      "type": "withdraw",
+      "price": 200000,
+      "refId": 1458985369,
+      "date": 1682886100000
+    },
+    {
+      "id": 4,
+      "type": "deposit",
+      "price": 450000,
+      "refId": 987654321,
+      "date": 1711937000000
+    },
+    {
+      "id": 5,
+      "type": "withdraw",
+      "price": 770000,
+      "refId": 741852963,
+      "date": 1711917089876
+    },
+    {
+      "id": 6,
+      "type": "deposit",
+      "price": 590000,
+      "refId": 987654321,
+      "date": 1640997292340
+    },
+    {
+      "id": 7,
+      "type": "withdraw",
+      "price": 300000,
+      "refId": 123456789,
+      "date": 1700000000000
+    },
+    {
+      "id": 8,
+      "type": "deposit",
+      "price": 1200000,
+      "refId": 888888888,
+      "date": 1720000000000
+    }
+  ]
+}
